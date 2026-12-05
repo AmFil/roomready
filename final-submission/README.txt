@@ -23,3 +23,20 @@ The completed checklist is Supporting Files/security/security-checklist.csv.
 Load Balancing and Traffic Simulation
 Pages 8 and 9
 Measured requests, results and monitoring observations are in Supporting Files/traffic.
+
+Team contributions this week
+
+Kameron Moshier
+Coordination and Delivery. Covered final submission coordination, budget review and pipeline and release evidence.
+
+Brady Schow
+Application. Covered the request workflow, application tests and saved data checks.
+
+Brayden Grant
+Platform. Covered hosting, storage, scaling settings and resource evidence.
+
+Paul Christiansen
+Security. Covered service account permissions, IAP access controls and access test results.
+
+Carter Pugh
+Verification. Covered checks of application behavior, access and recovery results.
