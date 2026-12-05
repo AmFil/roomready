@@ -23,5 +23,3 @@ The completed checklist is Supporting Files/security/security-checklist.csv.
 Load Balancing and Traffic Simulation
 Pages 8 and 9
 Measured requests, results and monitoring observations are in Supporting Files/traffic.
-
-Submit the link to this folder in Canvas. Each member submits their own confirmation and reflection separately.
