@@ -1,8 +1,7 @@
 RoomReady Final Project
 
 Open RoomReady Final Project.pdf to read the report.
-RoomReady Final Project.docx is the editable Word copy.
-Both contain all five components, including screenshots and diagrams.
+The PDF contains all five components, including screenshots and diagrams.
 
 Business Project
 Page 1
