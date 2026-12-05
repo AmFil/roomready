@@ -1,59 +1,37 @@
 # RoomReady Final Project
 
-RoomReady gave approved users one shared place to report classroom equipment problems and track them as Open, Working or Resolved.
+[Read the complete report](RoomReady%20Final%20Project.pdf) or [open the editable Word document](RoomReady%20Final%20Project.docx).
 
-## Find the five components
+All five components are in this one report. The business summary is one page and the governance policy is two pages.
 
-### 1 RoomReady Business Project
+## Find each component
 
-[PDF](01%20Business%20Project/RoomReady%20Business%20Project.pdf) and [Word](01%20Business%20Project/RoomReady%20Business%20Project.docx)
+| Component | Pages |
+| --- | --- |
+| Business Project | 1 |
+| CI CD Pipeline and Automated Deployment | 2 and 3 |
+| Governance and Compliance Policy | 4 and 5 |
+| Secure Infrastructure Setup | 6 and 7 |
+| Load Balancing and Traffic Simulation | 8 and 9 |
 
-One page covering the organization, problem, deployed tool, cloud strategy and team contributions.
+The diagrams and authentic screenshots are included in the report.
 
-### 2 RoomReady Pipeline
+## Supporting files
 
-[PDF](02%20CI%20CD%20Pipeline/RoomReady%20Pipeline.pdf) and [Word](02%20CI%20CD%20Pipeline/RoomReady%20Pipeline.docx)
+[Pipeline source and configuration](Supporting%20Files/config) includes the [workflow YAML](Supporting%20Files/config/.github/workflows/release.yml), [Dockerfile](Supporting%20Files/config/deployment/Dockerfile), image exclusions, application files and tests. This snapshot matches source commit `122f424653de4f1c0df7be9d965b6191c87f4bad`.
 
-The build and release explanation, pipeline diagram, successful run screenshot and exact source configuration.
+[Cloud settings](Supporting%20Files/settings/cloud-configuration.yaml) and [IAM settings](Supporting%20Files/settings/iam-and-federation.json) record the deployed configuration. These are observed settings rather than deployment templates.
 
-[Workflow YAML](02%20CI%20CD%20Pipeline/config/.github/workflows/release.yml) and [Docker configuration](02%20CI%20CD%20Pipeline/config/deployment/Dockerfile). The config folder also contains image exclusions, application source, package versions and tests.
+[Security evidence](Supporting%20Files/security) includes the [completed checklist](Supporting%20Files/security/security-checklist.csv), authenticated publisher API result and access checks.
 
-### 3 RoomReady Governance Policy
+[Traffic evidence](Supporting%20Files/traffic) includes the method, [thirty measured request results](Supporting%20Files/traffic/traffic-request-results.csv), latency summary and monitoring observations.
 
-[PDF](03%20Governance%20Policy/RoomReady%20Governance%20Policy.pdf) and [Word](03%20Governance%20Policy/RoomReady%20Governance%20Policy.docx)
-
-A two page policy covering framework choices, identity, service permissions, retention and incident response.
-
-### 4 RoomReady Secure Infrastructure
-
-[PDF](04%20Secure%20Infrastructure/RoomReady%20Secure%20Infrastructure.pdf) and [Word](04%20Secure%20Infrastructure/RoomReady%20Secure%20Infrastructure.docx)
-
-The authentication flow, IAM settings, genuine API audit screenshot and completed security checks.
-
-[IAM and federation settings](04%20Secure%20Infrastructure/settings/iam-and-federation.yaml), [security checklist](04%20Secure%20Infrastructure/evidence/security-checklist.csv) and [authenticated API result](04%20Secure%20Infrastructure/evidence/publisher-rollback-call.json).
-
-### 5 RoomReady Traffic and Scaling
-
-[PDF](05%20Traffic%20and%20Scaling/RoomReady%20Traffic%20and%20Scaling.pdf) and [Word](05%20Traffic%20and%20Scaling/RoomReady%20Traffic%20and%20Scaling.docx)
-
-The routing diagram, measured traffic scenario, scaling limits, results and improvement findings.
-
-[Request results](05%20Traffic%20and%20Scaling/evidence/traffic-request-results.csv), [simulation summary](05%20Traffic%20and%20Scaling/evidence/traffic-summary.json) and [deployed configuration](05%20Traffic%20and%20Scaling/settings/cloud-configuration.yaml).
-
-## Open the project
-
-[RoomReady application](https://roomready-et53s35jvq-uc.a.run.app/) requires an approved team Google account. The public repository link does not grant app access. The reports and included evidence can be reviewed without a cloud login.
-
-[Team source repository](https://github.com/AmFil/roomready) contains the maintained application. The included configuration snapshot matches commit `122f424653de4f1c0df7be9d965b6191c87f4bad`. Cloud settings are observed configuration records rather than deployment templates. No credentials are included.
-
-The pipeline deployed a candidate and checked its readiness through the Google API. Approved browser checks through IAP happened separately. The traffic report includes thirty measured application requests and the earlier split, promotion and rollback exercise. It does not claim a heavy load capacity test.
-
-## Team
+## Team and application
 
 Kameron Moshier handled Coordination and Delivery. Brady Schow handled Application. Brayden Grant handled Platform. Paul Christiansen handled Security. Carter Pugh handled Verification.
 
-## Individual submission
+[RoomReady](https://roomready-et53s35jvq-uc.a.run.app/) requires an approved team Google account. The report and supporting files can be reviewed without a cloud login. The maintained code is in the [team repository](https://github.com/AmFil/roomready).
 
-Kameron Moshier is the designated team submitter. Each member submits their own confirmation and reflection in Canvas. Include all five names, who submitted the team link, your own contribution this week and what you learned across the semester readings, labs, project work and Scrum roles. Explain specific examples in your own words.
+## Submission
 
-The shared package covers the five technical deliverables. The presentation recordings and slide deck are separate presentation work.
+Submit the link to this folder for the shared technical deliverables. Kameron Moshier is the designated team submitter. Each member separately submits the five team names, the actual submitter, their personal contribution and their semester reflection in Canvas. The presentation recordings and slide deck are separate presentation work.

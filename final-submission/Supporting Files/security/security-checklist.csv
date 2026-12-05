@@ -1,0 +1,10 @@
+Check,Result,Evidence relative to Supporting Files
+Separate identities,Passed,settings/iam-and-federation.json
+Scoped runtime and publishing roles,Passed,settings/iam-and-federation.json
+No user managed keys on runtime or publisher,Passed,settings/iam-and-federation.json
+Repository branch and workflow restricted federation,Passed,settings/iam-and-federation.json
+Authenticated publisher API update,Passed,security/publisher-rollback-call.json
+IAP protected normal and candidate addresses,Passed,security/access-checks.json
+Signed out redirect and denied service identity,Passed,security/access-checks.json
+Temporary signing permission removed,Passed,security/access-checks.json
+Signed IAP assertions and form protection,Passed,config/app/identity.py
