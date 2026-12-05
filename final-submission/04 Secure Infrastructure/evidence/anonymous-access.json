@@ -1,0 +1,15 @@
+{
+  "checked_utc": "2026-12-05T03:04:45.244884+00:00",
+  "results": [
+    {
+      "url": "https://roomready-et53s35jvq-uc.a.run.app/",
+      "http_status": 302,
+      "redirect_host": "accounts.google.com"
+    },
+    {
+      "url": "https://candidate---roomready-et53s35jvq-uc.a.run.app/",
+      "http_status": 302,
+      "redirect_host": "accounts.google.com"
+    }
+  ]
+}

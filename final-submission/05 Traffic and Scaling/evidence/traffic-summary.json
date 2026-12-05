@@ -1,0 +1,109 @@
+{
+  "checked_utc": "2026-12-05T03:10:35.284638+00:00",
+  "test_date_phoenix": "2026-12-04",
+  "started_utc": "2026-12-05T03:09:14.415Z",
+  "finished_utc": "2026-12-05T03:09:45.813Z",
+  "marker": "roomready-final-20261204",
+  "method": "Ten sequential signed in browser page loads to normal URL, then ten paired rounds of one normal and one candidate page load. Page loads only. No writes or traffic changes.",
+  "latency_source": "Cloud Run request log latency. Not browser wall time or internet round trip.",
+  "p95_method": "Nearest rank at ceil0.95timesn",
+  "all": {
+    "requests": 30,
+    "http_200": 30,
+    "http_4xx": 0,
+    "http_5xx": 0,
+    "min_ms": 32.090543,
+    "median_ms": 58.223722499999994,
+    "p95_ms_nearest_rank": 98.889531,
+    "max_ms": 170.05687899999998
+  },
+  "phases": {
+    "sequential": {
+      "requests": 10,
+      "http_200": 10,
+      "http_4xx": 0,
+      "http_5xx": 0,
+      "min_ms": 44.563659,
+      "median_ms": 61.160823,
+      "p95_ms_nearest_rank": 82.998984,
+      "max_ms": 82.998984
+    },
+    "paired": {
+      "requests": 20,
+      "http_200": 20,
+      "http_4xx": 0,
+      "http_5xx": 0,
+      "min_ms": 32.090543,
+      "median_ms": 56.546708499999994,
+      "p95_ms_nearest_rank": 98.889531,
+      "max_ms": 170.05687899999998
+    }
+  },
+  "revisions": {
+    "roomready-00004-td4": {
+      "requests": 20,
+      "http_200": 20,
+      "http_4xx": 0,
+      "http_5xx": 0,
+      "min_ms": 34.983503,
+      "median_ms": 56.546708499999994,
+      "p95_ms_nearest_rank": 78.59954900000001,
+      "max_ms": 82.998984
+    },
+    "roomready-r122f424653de-11-1": {
+      "requests": 10,
+      "http_200": 10,
+      "http_4xx": 0,
+      "http_5xx": 0,
+      "min_ms": 32.090543,
+      "median_ms": 59.613684500000005,
+      "p95_ms_nearest_rank": 170.05687899999998,
+      "max_ms": 170.05687899999998
+    }
+  },
+  "phase_revision": {
+    "sequential roomready-00004-td4": {
+      "requests": 10,
+      "http_200": 10,
+      "http_4xx": 0,
+      "http_5xx": 0,
+      "min_ms": 44.563659,
+      "median_ms": 61.160823,
+      "p95_ms_nearest_rank": 82.998984,
+      "max_ms": 82.998984
+    },
+    "paired roomready-00004-td4": {
+      "requests": 10,
+      "http_200": 10,
+      "http_4xx": 0,
+      "http_5xx": 0,
+      "min_ms": 34.983503,
+      "median_ms": 53.871439,
+      "p95_ms_nearest_rank": 70.138187,
+      "max_ms": 70.138187
+    },
+    "paired roomready-r122f424653de-11-1": {
+      "requests": 10,
+      "http_200": 10,
+      "http_4xx": 0,
+      "http_5xx": 0,
+      "min_ms": 32.090543,
+      "median_ms": 59.613684500000005,
+      "p95_ms_nearest_rank": 170.05687899999998,
+      "max_ms": 170.05687899999998
+    }
+  },
+  "browser_checks": {
+    "page_loads": 30,
+    "loaded": 30,
+    "demo_visible": 30,
+    "stable_release": 20,
+    "candidate_release": 10
+  },
+  "limits": [
+    "Bounded30GET functional traffic simulation, not a capacity benchmark.",
+    "Two simultaneous browser page loads in paired rounds, not a claim that backend execution overlapped for the entire round.",
+    "Candidate tag targets a revision directly. These paired rounds do not test random50/50routing. The earlier routing exercise establishes the split.",
+    "All30matchedCloudRunHTTPresponses are200. This applies only to the marked requests."
+  ]
+}

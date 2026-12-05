@@ -1,0 +1,41 @@
+{
+  "checked_utc": "2026-12-05T03:10:37.594460+00:00",
+  "traffic": [
+    {
+      "percent": 100,
+      "revisionName": "roomready-00004-td4"
+    },
+    {
+      "revisionName": "roomready-local-c927fb70-20261112180201",
+      "tag": "local-candidate",
+      "url": "https://local-candidate---roomready-et53s35jvq-uc.a.run.app"
+    },
+    {
+      "revisionName": "roomready-r122f424653de-11-1",
+      "tag": "candidate",
+      "url": "https://candidate---roomready-et53s35jvq-uc.a.run.app"
+    }
+  ],
+  "records": {
+    "http_status": 200,
+    "count": 11,
+    "has_next_page": false,
+    "latest_document_update": "2026-12-03T01:22:25.230587Z",
+    "known_examples": [
+      {
+        "request_id": "051c65f5ad994c4dbf690bc7b47bba47",
+        "status": "Resolved"
+      },
+      {
+        "request_id": "ac3ad1e313424a059327778c8e127528",
+        "status": "Resolved"
+      }
+    ]
+  },
+  "checks": {
+    "traffic_unchanged": true,
+    "database_count_unchanged": true,
+    "known_examples_unchanged": true,
+    "no_document_update_during_or_after_test": true
+  }
+}

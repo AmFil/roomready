@@ -1,0 +1,112 @@
+{
+  "evidence": "Recorded HTTP access checks at split, promotion and rollback",
+  "identity_type": "Denied test service account. This was not an unapproved human account test.",
+  "stages": [
+    {
+      "stage": "split",
+      "started_utc": "2026-11-30T15:43:10.897108+00:00",
+      "completed_utc": "2026-11-30T15:43:12.305979+00:00",
+      "verified_traffic_percentages": [
+        50,
+        50
+      ],
+      "test_identity": "roomready-denied-test@roomready-team-261030.iam.gserviceaccount.com",
+      "test_operator": "Kameron Moshier using approved temporary signing access",
+      "endpoints": [
+        {
+          "url": "https://roomready-et53s35jvq-uc.a.run.app/",
+          "signed_http": 403,
+          "iap_generated": true,
+          "explicit_access_denied": true,
+          "app_release_exposed": false,
+          "request_rows_or_form_exposed": false,
+          "anonymous_http": 302,
+          "anonymous_destination": "accounts.google.com"
+        },
+        {
+          "url": "https://candidate---roomready-et53s35jvq-uc.a.run.app/",
+          "signed_http": 403,
+          "iap_generated": true,
+          "explicit_access_denied": true,
+          "app_release_exposed": false,
+          "request_rows_or_form_exposed": false,
+          "anonymous_http": 302,
+          "anonymous_destination": "accounts.google.com"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "stage": "promote",
+      "started_utc": "2026-11-30T15:44:07.386308+00:00",
+      "completed_utc": "2026-11-30T15:44:08.731855+00:00",
+      "verified_traffic_percentages": [
+        0,
+        100
+      ],
+      "test_identity": "roomready-denied-test@roomready-team-261030.iam.gserviceaccount.com",
+      "test_operator": "Kameron Moshier using approved temporary signing access",
+      "endpoints": [
+        {
+          "url": "https://roomready-et53s35jvq-uc.a.run.app/",
+          "signed_http": 403,
+          "iap_generated": true,
+          "explicit_access_denied": true,
+          "app_release_exposed": false,
+          "request_rows_or_form_exposed": false,
+          "anonymous_http": 302,
+          "anonymous_destination": "accounts.google.com"
+        },
+        {
+          "url": "https://candidate---roomready-et53s35jvq-uc.a.run.app/",
+          "signed_http": 403,
+          "iap_generated": true,
+          "explicit_access_denied": true,
+          "app_release_exposed": false,
+          "request_rows_or_form_exposed": false,
+          "anonymous_http": 302,
+          "anonymous_destination": "accounts.google.com"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "stage": "rollback",
+      "started_utc": "2026-11-30T15:45:05.903153+00:00",
+      "completed_utc": "2026-11-30T15:45:07.328542+00:00",
+      "verified_traffic_percentages": [
+        100,
+        0
+      ],
+      "test_identity": "roomready-denied-test@roomready-team-261030.iam.gserviceaccount.com",
+      "test_operator": "Kameron Moshier using approved temporary signing access",
+      "endpoints": [
+        {
+          "url": "https://roomready-et53s35jvq-uc.a.run.app/",
+          "signed_http": 403,
+          "iap_generated": true,
+          "explicit_access_denied": true,
+          "app_release_exposed": false,
+          "request_rows_or_form_exposed": false,
+          "anonymous_http": 302,
+          "anonymous_destination": "accounts.google.com"
+        },
+        {
+          "url": "https://candidate---roomready-et53s35jvq-uc.a.run.app/",
+          "signed_http": 403,
+          "iap_generated": true,
+          "explicit_access_denied": true,
+          "app_release_exposed": false,
+          "request_rows_or_form_exposed": false,
+          "anonymous_http": 302,
+          "anonymous_destination": "accounts.google.com"
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "original_signing_policy_restored": true,
+  "owner_signing_denied_after_removal_http": 403,
+  "approved_browser_checks_passed": true,
+  "scope_note": "Six signed requests returned403 and six anonymous requests returned302. Approved browser checks were recorded separately. These are access checks rather than a sustained load test."
+}

@@ -1,0 +1,25 @@
+{
+  "timestamp_utc": "2026-11-30T15:44:44.198284Z",
+  "method": "google.cloud.run.v1.Services.ReplaceService",
+  "principal": "roomready-publisher@roomready-team-261030.iam.gserviceaccount.com",
+  "resource": "namespaces/roomready-team-261030/services/roomready",
+  "status": {},
+  "authorization_checks": [
+    {
+      "permission": "run.services.update",
+      "granted": true,
+      "resource": "namespaces/roomready-team-261030/services/roomready"
+    },
+    {
+      "permission": "run.services.update",
+      "granted": true,
+      "resource": "namespaces/roomready-team-261030/services/roomready"
+    }
+  ],
+  "operation": null,
+  "request_traffic": null,
+  "response_traffic": null,
+  "evidence": "Actual Google audit event matching the included screenshot",
+  "github_run": "https://github.com/AmFil/roomready/actions/runs/46453765709",
+  "retrieved_utc": "2026-12-05T03:05:37.682455+00:00"
+}

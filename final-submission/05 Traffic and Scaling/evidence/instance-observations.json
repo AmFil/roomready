@@ -1,0 +1,49 @@
+{
+  "observed_points": [
+    {
+      "revision": "roomready-00004-td4",
+      "state": "active",
+      "timestamp_utc": "2026-12-05T03:10:00Z",
+      "instances": 1
+    },
+    {
+      "revision": "roomready-00004-td4",
+      "state": "idle",
+      "timestamp_utc": "2026-12-05T03:10:00Z",
+      "instances": 0
+    },
+    {
+      "revision": "roomready-r122f424653de-11-1",
+      "state": "active",
+      "timestamp_utc": "2026-12-05T03:10:00Z",
+      "instances": 1
+    },
+    {
+      "revision": "roomready-r122f424653de-11-1",
+      "state": "idle",
+      "timestamp_utc": "2026-12-05T03:10:00Z",
+      "instances": 0
+    }
+  ],
+  "interpretation": "At03:10UTC Monitoring recorded one active instance on each revision. This is an observed instance count, not proof of an automatic scaleout transition.",
+  "metric": "run.googleapis.com/container/instance_count",
+  "source": "Google Cloud Monitoring API",
+  "cpu_metric": "run.googleapis.com/container/cpu/utilizations",
+  "cpu_observations": [
+    {
+      "revision": "roomready-00004-td4",
+      "start_utc": "2026-12-05T03:09:00.001Z",
+      "end_utc": "2026-12-05T03:10:00Z",
+      "sample_count": 1,
+      "mean_cpu_percent": 3.341568547992145
+    },
+    {
+      "revision": "roomready-r122f424653de-11-1",
+      "start_utc": "2026-12-05T03:09:00.001Z",
+      "end_utc": "2026-12-05T03:10:00Z",
+      "sample_count": 1,
+      "mean_cpu_percent": 7.11389346783182
+    }
+  ],
+  "cpu_scope": "The minute samples covered the test interval and may include other activity. They do not measure saturation."
+}

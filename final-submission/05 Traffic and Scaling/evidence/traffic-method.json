@@ -1,0 +1,32 @@
+{
+  "date_phoenix": "2026-12-04",
+  "date_utc": "2026-12-05",
+  "start_utc": "2026-12-05T03:09:14.415Z",
+  "finish_utc": "2026-12-05T03:09:45.813Z",
+  "tool": "Browser automation with an existing approved signed in Google session",
+  "steps": [
+    "Issue ten sequential navigations to the normal RoomReady root path.",
+    "Issue ten paired rounds, each navigating one normal URL tab and one tagged candidate tab concurrently. Wait for both before the next round.",
+    "Each navigation includes traffic_check=roomready-final-20261204, stage and sample query parameters for correlation.",
+    "For every loaded page, confirm RoomReady and the Demo208 example are visible and record the displayed stable or candidate release.",
+    "Query Cloud Run request logs for the exact marker and test time window. Match stage, hostname and sample against all30browser checks.",
+    "Calculate latency from Google request logs and nearest rank p95 independently for each phase and revision. Browser task duration is not used as server latency.",
+    "Read Cloud Monitoring container instance count near the test and verify traffic and saved request state afterward."
+  ],
+  "request_count": 30,
+  "request_method": "GET",
+  "application_path": "/",
+  "writes": 0,
+  "traffic_policy_changes": 0,
+  "expected_revision_distribution": {
+    "stable": 20,
+    "candidate": 10
+  },
+  "maximum_browser_navigation_concurrency": 2,
+  "sampling_limits": [
+    "This is a bounded functional traffic simulation, not a stress test or capacity certification.",
+    "The candidate URL directly selects its revision. The separate earlier50percent split exercise proves weighted routing.",
+    "A single instance gauge sample does not prove a scaleout event.",
+    "No credentials, authentication headers, personal addresses or client IPs are retained in the delivered evidence."
+  ]
+}
